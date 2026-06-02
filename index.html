@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Needs Resource Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="content">
+        <header class="app-header">
+            <h1>Caregiver Support Hub</h1>
+            <p>Reliable resources for your journey.</p>
+        </header>
+
+        <section class="resource-grid">
+            <div class="card">
+                <h3>📘 Educational Rights & IEPs</h3>
+                <p>Templates, legal guides, and advocacy tools for school meetings.</p>
+                <a href="#" class="card-link">View Resources →</a>
+            </div>
+
+            <div class="card">
+                <h3>🧘‍♂️ Therapy & Local Providers</h3>
+                <p>Vetted directories for OT, PT, speech, and behavioral therapies.</p>
+                <a href="#" class="card-link">View Directory →</a>
+            </div>
+
+            <div class="card">
+                <h3>❤️ Parent Support Groups</h3>
+                <p>Connect with local and online communities who truly understand.</p>
+                <a href="#" class="card-link">Find a Group →</a>
+            </div>
+        </section>
+
+        <section id="contact-section" class="contact-box">
+            <h2>Connect with a Professional</h2>
+            <p>Ask a question privately. A specialist will respond within 24 hours.</p>
+            
+            <form action="https://formspree.io/f/your_id_here" method="POST" class="app-form">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required placeholder="Jane Doe">
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="jane@example.com">
+
+                <label for="message">How can we help you today?</label>
+                <textarea id="message" name="message" rows="5" required placeholder="Type your question here..."></textarea>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Need specific guidance? <a href="#contact-section" class="footer-btn">Ask a Professional</a></p>
+    </footer>
+
+</body>
+</html>
