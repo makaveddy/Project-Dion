@@ -117,29 +117,12 @@ body {
     text-decoration: none;
     font-weight: bold;
     margin-bottom: 20px;
+    padding: 8px 12px;
+    background-color: #e2e8f0; /* Adds a nice light-gray button background */
+    border-radius: 6px;
 }
 
 .back-btn:hover {
-    text-decoration: underline;
-}
-
-/* Resource Article Styling */
-.resource-header {
-    margin-bottom: 25px;
-}
-
-.resource-article h2 {
-    color: #1a365d;
-    margin: 25px 0 10px 0;
-    font-size: 1.4rem;
-}
-
-.resource-article p, .resource-article ol {
-    line-height: 1.6;
-    color: #4a5568;
-    margin-bottom: 15px;
-}
-
-.resource-article ol {
-    padding-left: 20px;
+    background-color: #cbd5e0; /* Darkens slightly when hovered */
+    text-decoration: none;
 }
