@@ -5,6 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Special Needs Resource Hub</title>
     <link rel="stylesheet" href="style.css">
+    <script>
+        // Forces internal links to stay inside the iOS Home Screen standalone app
+        document.addEventListener('click', function(e) {
+            var target = e.target;
+            while (target && target.nodeName !== 'A') {
+                target = target.parentNode;
+            }
+            if (target && target.href && target.getAttribute('href').indexOf('http') !== 0 && !target.target) {
+                e.preventDefault();
+                window.location = target.href;
+            }
+        }, false);
+    </script>
+
 </head>
 <body>
 
